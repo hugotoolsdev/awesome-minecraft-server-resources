@@ -49,6 +49,7 @@ Guides and comparisons for hosting a Minecraft server.
 - [Shockbyte](https://shockbyte.com) — Popular budget Minecraft hosting provider.
 - [Bisect Hosting](https://www.bisecthosting.com) — Minecraft hosting with one-click modpack installs.
 - [Apex Hosting](https://apexminecrafthosting.com) — Beginner-friendly Minecraft server hosting.
+- [PepeHost](https://pepehost.eu/en/minecraft-server-hosting) — Minecraft hosting from €0.99/week (4 GB RAM), Ryzen 9 9950X premium plans in Warsaw and a 7-day free test server.
 
 ---
 
