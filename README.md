@@ -49,6 +49,7 @@ Guides and comparisons for hosting a Minecraft server.
 - [Shockbyte](https://shockbyte.com) — Popular budget Minecraft hosting provider.
 - [Bisect Hosting](https://www.bisecthosting.com) — Minecraft hosting with one-click modpack installs.
 - [Apex Hosting](https://apexminecrafthosting.com) — Beginner-friendly Minecraft server hosting.
+- [games-hosting](https://games-hosting.net/en/games/minecraft) — Minecraft hosting billed per hour the server is on; it sleeps when nobody is connected.
 
 ---
 
